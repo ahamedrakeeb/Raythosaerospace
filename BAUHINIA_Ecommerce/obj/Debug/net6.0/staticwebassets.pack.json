@@ -1,0 +1,1705 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\BAUHINIA_Ecommerce.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BAUHINIA_Ecommerce.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\ProductImg\\G243428412.png",
+      "PackagePath": "staticwebassets\\ProductImg\\G243428412.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\ProductImg\\ahzam243400815.jpg",
+      "PackagePath": "staticwebassets\\ProductImg\\ahzam243400815.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\ProductImg\\egb243413319.jpeg",
+      "PackagePath": "staticwebassets\\ProductImg\\egb243413319.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\ProductImg\\wp2754862243905572.jpg",
+      "PackagePath": "staticwebassets\\ProductImg\\wp2754862243905572.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\ProductImg\\wp2754862245205952.jpg",
+      "PackagePath": "staticwebassets\\ProductImg\\wp2754862245205952.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\css\\demo.css",
+      "PackagePath": "staticwebassets\\assets\\be\\css\\demo.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\avatars\\1.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\avatars\\1.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\avatars\\5.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\avatars\\5.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\avatars\\6.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\avatars\\6.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\avatars\\7.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\avatars\\7.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\avatars\\user-default.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\avatars\\user-default.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\backgrounds\\18.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\backgrounds\\18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\1.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\11.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\12.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\13.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\17.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\18.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\19.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\2.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\20.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\20.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\3.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\4.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\5.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\elements\\7.jpg",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\elements\\7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\favicon\\faviconb.ico",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\favicon\\faviconb.ico"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\asana.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\asana.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\behance.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\behance.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\dribbble.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\dribbble.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\facebook.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\facebook.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\github.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\github.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\google.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\google.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\instagram.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\instagram.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\mailchimp.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\mailchimp.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\slack.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\slack.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\brands\\twitter.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\brands\\twitter.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\unicons\\cc-primary.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\unicons\\cc-primary.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\unicons\\cc-success.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\unicons\\cc-success.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\unicons\\cc-warning.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\unicons\\cc-warning.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\unicons\\chart-success.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\unicons\\chart-success.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\unicons\\chart.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\unicons\\chart.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\unicons\\paypal.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\unicons\\paypal.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\unicons\\wallet-info.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\unicons\\wallet-info.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\icons\\unicons\\wallet.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\icons\\unicons\\wallet.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\illustrations\\girl-doing-yoga-light.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\illustrations\\girl-doing-yoga-light.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\illustrations\\man-with-laptop-light.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\illustrations\\man-with-laptop-light.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\illustrations\\page-misc-error-light.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\illustrations\\page-misc-error-light.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\layouts\\layout-container-light.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\layouts\\layout-container-light.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\layouts\\layout-fluid-light.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\layouts\\layout-fluid-light.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\layouts\\layout-without-menu-light.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\layouts\\layout-without-menu-light.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\layouts\\layout-without-navbar-light.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\layouts\\layout-without-navbar-light.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\img\\logo\\logo.png",
+      "PackagePath": "staticwebassets\\assets\\be\\img\\logo\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\js\\config.js",
+      "PackagePath": "staticwebassets\\assets\\be\\js\\config.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\js\\dashboards-analytics.js",
+      "PackagePath": "staticwebassets\\assets\\be\\js\\dashboards-analytics.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\js\\extended-ui-perfect-scrollbar.js",
+      "PackagePath": "staticwebassets\\assets\\be\\js\\extended-ui-perfect-scrollbar.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\js\\form-basic-inputs.js",
+      "PackagePath": "staticwebassets\\assets\\be\\js\\form-basic-inputs.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\js\\main.js",
+      "PackagePath": "staticwebassets\\assets\\be\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\js\\pages-account-settings-account.js",
+      "PackagePath": "staticwebassets\\assets\\be\\js\\pages-account-settings-account.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\js\\ui-modals.js",
+      "PackagePath": "staticwebassets\\assets\\be\\js\\ui-modals.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\js\\ui-popover.js",
+      "PackagePath": "staticwebassets\\assets\\be\\js\\ui-popover.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\js\\ui-toasts.js",
+      "PackagePath": "staticwebassets\\assets\\be\\js\\ui-toasts.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\css\\core.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\css\\core.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\css\\pages\\page-account-settings.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\css\\pages\\page-account-settings.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\css\\pages\\page-auth.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\css\\pages\\page-auth.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\css\\pages\\page-icons.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\css\\pages\\page-icons.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\css\\pages\\page-misc.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\css\\pages\\page-misc.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\css\\theme-default.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\css\\theme-default.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\fonts\\boxicons.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\fonts\\boxicons.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.eot",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.svg",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.ttf",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.woff",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.woff2",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\fonts\\boxicons\\boxicons.woff2"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\js\\helpers.js",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\js\\helpers.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\js\\menu.js",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\js\\menu.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\apex-charts\\apex-charts.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\apex-charts\\apex-charts.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\apex-charts\\apexcharts.js",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\apex-charts\\apexcharts.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\highlight\\highlight-github.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\highlight\\highlight-github.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\highlight\\highlight.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\highlight\\highlight.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\highlight\\highlight.js",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\highlight\\highlight.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\jquery\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\masonry\\masonry.js",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\masonry\\masonry.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.css",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.js",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\perfect-scrollbar\\perfect-scrollbar.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\be\\vendor\\libs\\popper\\popper.js",
+      "PackagePath": "staticwebassets\\assets\\be\\vendor\\libs\\popper\\popper.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\css\\main.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\css\\main.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\css\\util.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\css\\util.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-Black.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-Black.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-BlackItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-Bold.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-Bold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-BoldItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-ExtraBold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-ExtraLight.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-Italic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-Italic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-Light.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-Light.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-LightItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-Medium.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-Medium.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-MediumItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-Regular.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-SemiBold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-Thin.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-Thin.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\Montserrat-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\Montserrat-ThinItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Montserrat\\OFL.txt",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Montserrat\\OFL.txt"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\PlayfairDisplay\\OFL.txt",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\PlayfairDisplay\\OFL.txt"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-Black.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-Black.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-BlackItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-Bold.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-Bold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-BoldItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-Italic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-Italic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-Regular.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\PlayfairDisplay\\PlayfairDisplay-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-Black.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-Black.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-BlackItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-Bold.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-Bold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-BoldItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-ExtraBold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-ExtraLight.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-Italic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-Italic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-Light.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-Light.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-LightItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-Medium.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-Medium.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-MediumItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-Regular.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-SemiBold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-Thin.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-Thin.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\Poppins\\Poppins-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\Poppins\\Poppins-ThinItalic.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\HELP-US-OUT.txt",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\HELP-US-OUT.txt"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\css\\font-awesome.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\css\\font-awesome.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\animated.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\animated.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\bordered-pulled.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\bordered-pulled.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\core.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\core.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\fixed-width.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\fixed-width.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\font-awesome.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\font-awesome.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\icons.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\icons.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\larger.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\larger.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\list.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\list.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\mixins.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\mixins.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\path.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\path.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\rotated-flipped.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\rotated-flipped.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\screen-reader.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\screen-reader.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\stacked.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\stacked.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\variables.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\less\\variables.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_animated.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_animated.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_bordered-pulled.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_bordered-pulled.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_core.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_core.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_fixed-width.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_fixed-width.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_icons.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_icons.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_larger.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_larger.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_list.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_list.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_mixins.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_mixins.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_path.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_path.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_rotated-flipped.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_rotated-flipped.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_screen-reader.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_screen-reader.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_stacked.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_stacked.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\font-awesome.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\font-awesome-4.7.0\\scss\\font-awesome.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\iconic\\css\\material-design-iconic-font.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\iconic\\css\\material-design-iconic-font.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\iconic\\css\\material-design-iconic-font.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\iconic\\css\\material-design-iconic-font.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.eot",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.eot"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.svg",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.svg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff2",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff2"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.eot",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.eot"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.svg",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.svg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff2",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\linearicons-v1.0.0\\WebFont\\Linearicons-Free.woff2"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\fonts\\linearicons-v1.0.0\\icon-font.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\fonts\\linearicons-v1.0.0\\icon-font.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\about-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\about-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\about-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\about-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\avatar-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\avatar-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\banner-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\banner-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\banner-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\banner-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\banner-03.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\banner-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\banner-04.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\banner-04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\banner-05.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\banner-05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\banner-06.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\banner-06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\banner-07.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\banner-07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\banner-08.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\banner-08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\banner-09.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\banner-09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\bg-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\bg-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\bg-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\bg-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\blog-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\blog-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\blog-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\blog-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\blog-03.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\blog-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\blog-04.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\blog-04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\blog-05.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\blog-05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\blog-06.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\blog-06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\gallery-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\gallery-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\gallery-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\gallery-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\gallery-03.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\gallery-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\gallery-04.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\gallery-04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\gallery-05.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\gallery-05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\gallery-06.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\gallery-06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\gallery-07.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\gallery-07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\gallery-08.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\gallery-08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\gallery-09.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\gallery-09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\favicon.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-close.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-close.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-close2.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-close2.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-email.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-email.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-heart-01.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-heart-01.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-heart-02.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-heart-02.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-next.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-next.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-pay-01.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-pay-01.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-pay-02.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-pay-02.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-pay-03.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-pay-03.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-pay-04.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-pay-04.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-pay-05.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-pay-05.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\icon-prev.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\icon-prev.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\logo-01.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\logo-01.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\logo-02.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\logo-02.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\icons\\pin.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\icons\\pin.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\item-cart-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\item-cart-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\item-cart-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\item-cart-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\item-cart-03.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\item-cart-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\item-cart-04.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\item-cart-04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\item-cart-05.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\item-cart-05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\logo.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-03.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-04.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-05.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-06.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-07.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-08.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-09.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-10.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-11.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-12.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-13.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-14.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-15.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-16.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-detail-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-detail-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-detail-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-detail-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-detail-03.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-detail-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-min-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-min-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-min-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-min-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\product-min-03.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\product-min-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\r-logo.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\r-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\slide-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\slide-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\slide-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\slide-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\slide-03.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\slide-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\slide-04.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\slide-04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\slide-05.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\slide-05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\slide-06.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\slide-06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\slide-07.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\slide-07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\thumb-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\thumb-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\thumb-02.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\thumb-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\images\\thumb-03.jpg",
+      "PackagePath": "staticwebassets\\assets\\fe\\images\\thumb-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\js\\main.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\js\\map-custom.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\js\\map-custom.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\js\\slick-custom.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\js\\slick-custom.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\MagnificPopup\\jquery.magnific-popup.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\MagnificPopup\\jquery.magnific-popup.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\MagnificPopup\\jquery.magnific-popup.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\MagnificPopup\\jquery.magnific-popup.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\MagnificPopup\\magnific-popup.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\MagnificPopup\\magnific-popup.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\animate\\animate.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\animate\\animate.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\animsition\\css\\animsition.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\animsition\\css\\animsition.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\animsition\\css\\animsition.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\animsition\\css\\animsition.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\animsition\\js\\animsition.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\animsition\\js\\animsition.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\animsition\\js\\animsition.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\animsition\\js\\animsition.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\js\\popper.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\js\\popper.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\js\\popper.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\js\\popper.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\bootstrap\\js\\tooltip.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\bootstrap\\js\\tooltip.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\countdowntime\\countdowntime.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\countdowntime\\countdowntime.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\css-hamburgers\\hamburgers.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\css-hamburgers\\hamburgers.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\css-hamburgers\\hamburgers.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\css-hamburgers\\hamburgers.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\daterangepicker\\daterangepicker.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\daterangepicker\\daterangepicker.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\daterangepicker\\daterangepicker.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\daterangepicker\\daterangepicker.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\daterangepicker\\moment.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\daterangepicker\\moment.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\daterangepicker\\moment.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\daterangepicker\\moment.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\isotope\\isotope.pkgd.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\isotope\\isotope.pkgd.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jquery\\jquery-3.2.1.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jquery\\jquery-3.2.1.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\external\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\external\\jquery\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_444444_256x240.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_444444_256x240.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_555555_256x240.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_555555_256x240.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_777620_256x240.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_777620_256x240.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_777777_256x240.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_777777_256x240.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_cc0000_256x240.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_cc0000_256x240.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_ffffff_256x240.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\images\\ui-icons_ffffff_256x240.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\index.html",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\jquery-ui.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\jquery-ui.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\jquery-ui.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\jquery-ui.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\jquery-ui.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\jquery-ui.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\jquery-ui.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\jquery-ui.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\jquery-ui.structure.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\jquery-ui.structure.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\jquery-ui.structure.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\jquery-ui.structure.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\jquery-ui.theme.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\jquery-ui.theme.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\jqueryui\\jquery-ui.theme.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\jqueryui\\jquery-ui.theme.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\css\\lightbox.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\css\\lightbox.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\css\\lightbox.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\css\\lightbox.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\images\\close.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\images\\close.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\images\\loading.gif",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\images\\loading.gif"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\images\\next.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\images\\next.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\images\\prev.png",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\images\\prev.png"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\js\\lightbox-plus-jquery.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\js\\lightbox-plus-jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\js\\lightbox-plus-jquery.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\js\\lightbox-plus-jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\js\\lightbox-plus-jquery.min.map",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\js\\lightbox-plus-jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\js\\lightbox.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\js\\lightbox.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\js\\lightbox.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\js\\lightbox.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\lightbox2\\js\\lightbox.min.map",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\lightbox2\\js\\lightbox.min.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\parallax100\\parallax100.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\parallax100\\parallax100.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\perfect-scrollbar\\perfect-scrollbar.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\perfect-scrollbar\\perfect-scrollbar.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\perfect-scrollbar\\perfect-scrollbar.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\perfect-scrollbar\\perfect-scrollbar.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\select2\\select2.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\select2\\select2.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\select2\\select2.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\select2\\select2.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\select2\\select2.min.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\select2\\select2.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\select2\\select2.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\select2\\select2.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\ajax-loader.gif"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\config.rb",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\config.rb"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\fonts\\slick.eot",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\fonts\\slick.eot"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\fonts\\slick.svg",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\fonts\\slick.svg"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\fonts\\slick.ttf",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\fonts\\slick.ttf"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\fonts\\slick.woff",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\fonts\\slick.woff"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\slick-theme.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\slick-theme.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\slick-theme.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\slick-theme.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\slick-theme.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\slick-theme.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\slick.css",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\slick.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\slick.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\slick.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\slick.less",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\slick.less"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\slick.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\slick.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\slick\\slick.scss",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\slick\\slick.scss"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\assets\\fe\\vendor\\sweetalert\\sweetalert.min.js",
+      "PackagePath": "staticwebassets\\assets\\fe\\vendor\\sweetalert\\sweetalert.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\css\\dataTables.bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\dataTables.bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\css\\jquery.dataTables.min.css",
+      "PackagePath": "staticwebassets\\css\\jquery.dataTables.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\js\\function.js",
+      "PackagePath": "staticwebassets\\js\\function.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\azhar\\source\\repos\\Aerospace_ecommerce\\Aerospace_ecommerce\\BAUHINIA_Ecommerce\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.BAUHINIA_Ecommerce.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.BAUHINIA_Ecommerce.props",
+      "PackagePath": "build\\BAUHINIA_Ecommerce.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.BAUHINIA_Ecommerce.props",
+      "PackagePath": "buildMultiTargeting\\BAUHINIA_Ecommerce.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.BAUHINIA_Ecommerce.props",
+      "PackagePath": "buildTransitive\\BAUHINIA_Ecommerce.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

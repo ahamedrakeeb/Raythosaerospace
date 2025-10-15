@@ -1,0 +1,236 @@
+﻿
+@{
+    ViewData["Title"] = "Cart Product Customizing";
+}
+
+<script type="text/javascript">
+
+
+    function getSelectValues() {
+        var selectElements = document.querySelectorAll('select.addon-select');
+        var selectedValuesArray = [];
+
+        selectElements.forEach(function (selectElement) {
+            var selectId = selectElement.id;
+            var selectedValue = selectElement.value;
+
+            if (selectedValue != "" && selectedValue != undefined) {
+                // Add the selected value to the array
+                selectedValuesArray.push({ id: selectId, value: selectedValue });
+            }
+     
+        });
+
+        return selectedValuesArray;
+    }
+
+
+    function updateCart(prod_id) {
+    
+      
+        var selectedValuesArray = getSelectValues();
+        console.log(selectedValuesArray);
+        const formData = new FormData();
+        formData.append('ProductId', prod_id);
+        formData.append('CartItemId', "@Model.ShoppingCartItem.ID");
+        // formData.append('P_quantity', document.getElementById('p_quantity').value);
+        formData.append('P_quantity', 1)
+        formData.append('Paint', false);
+        formData.append('selectedAddons', JSON.stringify(selectedValuesArray));
+
+        $.ajax({
+            async: true,
+            type: 'POST',
+            contentType: false,
+            processData: false,
+            datatype: "application/json",
+            data: formData,
+            url: '/Home/UpdateProductInCart',
+            success: function (data) {
+                //alert("Message : " + data.message);
+                // $("#CartCount").text(data.Count);
+            }
+            ,
+            error: function (jqXHR, textStatus, errorThrown) {
+                alert("There is a problem." + errorThrown);
+            }
+
+        });
+    }
+
+
+
+</script>
+
+
+<!-- breadcrumb -->
+<div class="container">
+    <div class="bread-crumb flex-w p-l-25 p-r-15 p-t-30 p-lr-0-lg">
+        <a asp-action="ShoppingCart" class="stext-109 cl8 hov-cl1 trans-04">
+            <h5> Cart </h5>
+            <i class="fa fa-angle-right m-l-9 m-r-10" aria-hidden="true"></i>
+        </a>
+        <h5 style="margin-left:5px;margin-right:5px;"> / </h5>
+        <a href="#">
+            <span class="stext-109 cl4">
+                <h5> Product </h5>
+            </span>
+        </a>
+    </div>
+</div>
+
+
+
+<!-- Product Detail -->
+<section class="sec-product-detail bg0 p-t-65 p-b-60">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 col-lg-7 p-b-30">
+                <div class="p-l-25 p-r-30 p-lr-0-lg">
+                    <div class="wrap-slick3 flex-sb flex-w">
+                        <div class="wrap-slick3-dots"></div>
+                        <div class="wrap-slick3-arrows flex-sb-m flex-w"></div>
+
+                        <div class="slick3 gallery-lb">
+                            <div class="item-slick3" data-thumb="@Url.Content("~/ProductImg/" + @Model.Product.ProductPicUrl)">
+                                <div class="wrap-pic-w pos-relative">
+                                    <img src="@Url.Content("~/ProductImg/" + @Model.Product.ProductPicUrl)" alt="IMG-PRODUCT">
+
+                                    <a class="flex-c-m size-108 how-pos1 bor0 fs-16 cl10 bg0 hov-btn3 trans-04" href="@Url.Content("~/ProductImg/" + @Model.Product.ProductPicUrl)">
+                                        <i class="fa fa-expand"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-5 p-b-30">
+                <div class="p-r-50 p-t-5 p-lr-0-lg">
+                    <h4 class="mtext-105 cl2 js-name-detail p-b-14">
+                        @Model.Product.ProductName
+                    </h4>
+
+                    <span class="mtext-106 cl2">
+                        Rs.@Model.Product.ProductPrice
+                    </span>
+
+                    <p class="stext-102 cl3 p-t-23">
+                        @Model.Product.ProductDescription
+                    </p>
+
+                    <!--  -->
+                    <div class="p-t-33">
+                       
+
+                        <div class="flex-w flex-r-m p-b-10">
+                            <div class="size-203 flex-c-m respon6">
+                               Custom Paint
+                            </div>
+
+                            <div class="size-204 respon6-next">
+                                <div class="rs1-select2 bor8 bg0">
+                                    <select class="js-select2 addon-select" name="addons" id="paint-addon">
+                                        <option>Choose an option</option>
+                                        <option value="" selected>Stock (White)</option>
+                                        <option value="red">Red - $ 500</option>
+                                        <option value="blue">Blue - $ 500</option>
+                                        <option value="light_green">Light Green - $ 750</option>
+                                        <option value="grey">Grey - $ 1000</option>
+                                    </select>
+                                    <div class="dropDownSelect2"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-w flex-r-m p-b-10">
+                            <div class="size-203 flex-c-m respon6">
+                                Seating Brand
+                            </div>
+
+                            <div class="size-204 respon6-next">
+                                <div class="rs1-select2 bor8 bg0">
+                                    <select class="js-select2 addon-select" name="addons" id="seat-brand-addon">
+                                        <option>Choose an option</option>
+                                        <option value="" selected>Stock</option>
+                                        <option value="type1">Stelia - $ 2500</option>
+                                        <option value="type2">Recaro - $ 2500</option>
+                                        <option value="type3">Collins Aeropsace - $ 3000</option>
+                                        <option value="type4">Haeco - $ 7000</option>
+                                    </select>
+                                    <div class="dropDownSelect2"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex-w flex-r-m p-b-10">
+                            <div class="size-203 flex-c-m respon6">
+                                Seating Config
+                            </div>
+
+                            <div class="size-204 respon6-next">
+                                <div class="rs1-select2 bor8 bg0">
+                                    <select class="js-select2 addon-select" name="addons" id="seat-config-addon">
+                                        <option>Choose an option</option>
+                                        <option value="" selected>Stock (Commercial Aircraft) </option>
+                                        <option value="type1">First Class - $ 1500</option>
+                                        <option value="type2">Business Class - $ 2500</option>
+                                        <option value="type3">Premium Economy - $ 4000</option>
+                                     
+                                    </select>
+                                    <div class="dropDownSelect2"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex-w flex-r-m p-b-10">
+                            <div class="size-203 flex-c-m respon6">
+                                Interior Design
+                            </div>
+
+                            <div class="size-204 respon6-next">
+                                <div class="rs1-select2 bor8 bg0">
+                                    <select class="js-select2 addon-select" name="addons" id="interior-design-addon">
+                                        <option>Choose an option</option>
+                                        <option value="" selected>Stock </option>
+                                        <option value="type1">Master Bedroom Suite - $ 1500</option>
+                                        <option value="type2">Full Bar and Kitchen - $ 2500</option>
+                                        <option value="type3">King Living Space - $ 4000</option>
+
+                                    </select>
+                                    <div class="dropDownSelect2"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex-w flex-r-m p-b-10">
+                            <div class="size-204 flex-w flex-m respon6-next">
+                                @*<div class="wrap-num-product flex-w m-r-20 m-tb-10">
+                                    <div class="btn-num-product-down cl8 hov-btn3 trans-04 flex-c-m">
+                                        <i class="fs-16 zmdi zmdi-minus"></i>
+                                    </div>
+
+                                    <input class="mtext-104 cl3 txt-center num-product" id="p_quantity" type="number" name="product-quantity" value="@Model.ShoppingCartItem.Quantity">
+
+                                    <div class="btn-num-product-up cl8 hov-btn3 trans-04 flex-c-m">
+                                        <i class="fs-16 zmdi zmdi-plus"></i>
+                                </div> *@
+                            </div>
+
+                            <button class="flex-c-m stext-101 cl0 size-101 bg1 bor1 hov-btn1 p-lr-15 trans-04 js-addcart-detail" onclick="updateCart(@Model.Product.ProductId)">
+                                    Update cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--  -->
+                    
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+

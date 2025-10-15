@@ -1,0 +1,249 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = BAUHINIA_Ecommerce
+build_property.RootNamespace = BAUHINIA_Ecommerce
+build_property.ProjectDir = C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\BAUHINIA_Ecommerce\
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\BAUHINIA_Ecommerce
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Pages/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX0xheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Category/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcnlcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Category/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcnlcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Category/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcnlcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Category/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcnlcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Category/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcnlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Customer/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Customer/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Customer/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Customer/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Customer/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Customer/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VzdG9tZXJcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Dashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFzaGJvYXJkXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Error/PageNotFound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXJyb3JcUGFnZU5vdEZvdW5kLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Home/About.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Home/Checkout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDaGVja291dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Home/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Home/CustomizeCartItem.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDdXN0b21pemVDYXJ0SXRlbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Home/Product.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcm9kdWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Home/Shop.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTaG9wLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Home/ShoppingCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTaG9wcGluZ0NhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Login/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Login/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cUmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Order/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Order/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Order/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Order/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Order/Income.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcSW5jb21lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Order/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Order/MyOrder.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcTXlPcmRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Order/MyOrderDetail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJcTXlPcmRlckRldGFpbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Product/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Product/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Product/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Product/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Product/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Product/Stock.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxTdG9jay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Shared/Components/Customer/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcQ3VzdG9tZXJcRGVmYXVsdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Shared/Components/DashboardNav/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcRGFzaGJvYXJkTmF2XERlZmF1bHQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Shared/Components/DashboardSidebar/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcRGFzaGJvYXJkU2lkZWJhclxEZWZhdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Shared/_LayoutCustomerOrder.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRDdXN0b21lck9yZGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Shared/_LayoutDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXREYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Shared/_ShoppingCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TaG9wcGluZ0NhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/User/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/User/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/User/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/User/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/User/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/azhar/source/repos/Aerospace_ecommerce/Aerospace_ecommerce/BAUHINIA_Ecommerce/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-lkigo053u9

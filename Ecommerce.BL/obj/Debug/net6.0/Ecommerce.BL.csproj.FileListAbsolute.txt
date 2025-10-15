@@ -1,0 +1,84 @@
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.deps.json
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.dll
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.pdb
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Data.dll
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.IBL.dll
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Model.dll
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.ViewModel.dll
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Data.pdb
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.IBL.pdb
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Model.pdb
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.ViewModel.pdb
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.AssemblyReference.cache
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.AssemblyInfoInputs.cache
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.AssemblyInfo.cs
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.CoreCompileInputs.cache
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.CopyComplete
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.dll
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\refint\Ecommerce.BL.dll
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.pdb
+C:\Users\azhar\source\repos\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\ref\Ecommerce.BL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.deps.json
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Data.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.IBL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Model.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.ViewModel.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Data.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.IBL.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Model.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.ViewModel.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.AssemblyReference.cache
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.AssemblyInfoInputs.cache
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.AssemblyInfo.cs
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.CoreCompileInputs.cache
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.CopyComplete
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\refint\Ecommerce.BL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\ecommerce_clothing_store-master\ecommerce_clothing_store-master\Ecommerce.BL\obj\Debug\net6.0\ref\Ecommerce.BL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.deps.json
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Data.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.IBL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Model.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.ViewModel.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Data.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.IBL.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Model.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.ViewModel.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.AssemblyReference.cache
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.AssemblyInfoInputs.cache
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.AssemblyInfo.cs
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.CoreCompileInputs.cache
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.CopyComplete
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\refint\Ecommerce.BL.dll
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.pdb
+C:\Users\Sajid Ameen\Desktop\Projects\ASP\TryOut\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\ref\Ecommerce.BL.dll
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.deps.json
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.dll
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.BL.pdb
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Data.dll
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.IBL.dll
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Model.dll
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.ViewModel.dll
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Data.pdb
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.IBL.pdb
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.Model.pdb
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\bin\Debug\net6.0\Ecommerce.ViewModel.pdb
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.AssemblyReference.cache
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.AssemblyInfoInputs.cache
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.AssemblyInfo.cs
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.CoreCompileInputs.cache
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.csproj.CopyComplete
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.dll
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\refint\Ecommerce.BL.dll
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\Ecommerce.BL.pdb
+C:\Users\azhar\source\repos\Aerospace_ecommerce\Aerospace_ecommerce\Ecommerce.BL\obj\Debug\net6.0\ref\Ecommerce.BL.dll
